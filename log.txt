@@ -1,0 +1,28 @@
+Starting workflow...
+
+File ID 1: assignment1.pdf
+Category : Documents | Project : College_Docs
+Try 1 (Key: *****) sending assignment1.pdf
+Done! Saved in /College_Docs/Documents/assignment1.pdf
+
+File ID 2: Timetable.png
+Category : Images | Project : Tech_Fest
+Try 1 (Key: *****) sending Timetable.png
+Done! Saved in /Tech_Fest/Images/Timetable.png
+
+File ID 3: BCA Sem1.docx
+Rejected: Missing name or project
+
+File ID 1: assignment1.pdf
+Skipped: Duplicate ID
+
+File ID 4: intro.mp4
+Category : Videos | Project : Tech_Fest
+Try 1 (Key: *****) sending intro.mp4
+Failed to upload, retrying...
+Try 2 (Key: *****) sending intro.mp4
+Failed to upload, retrying...
+Try 3 (Key: *****) sending intro.mp4
+Done! Saved in /Tech_Fest/Videos/intro.mp4
+
+All files checked.
